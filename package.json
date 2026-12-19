@@ -8,13 +8,13 @@
     "markdown",
     "parser"
   ],
-  "homepage": "https://github.com/otnc/discomd#readme",
+  "homepage": "https://github.com/betterlib/discomd#readme",
   "bugs": {
-    "url": "https://github.com/otnc/discomd/issues"
+    "url": "https://github.com/betterlib/discomd/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/discomd.git"
+    "url": "git+https://github.com/betterlib/discomd.git"
   },
   "license": "MIT",
   "author": "otoneko.",

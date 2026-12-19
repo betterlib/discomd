@@ -3,8 +3,8 @@
 Some useful features for Discord Markdown
 
 [![npm](https://img.shields.io/npm/v/discomd)](https://www.npmjs.com/package/discomd)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/otnc/discomd/ci.yml?branch=main)](https://github.com/otnc/discomd/actions)
-[![GitHub](https://img.shields.io/github/license/otnc/discomd)](https://github.com/otnc/discomd/blob/main/LICENSE)
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/betterlib/discomd/ci.yml?branch=main)](https://github.com/betterlib/discomd/actions)
+[![GitHub](https://img.shields.io/github/license/betterlib/discomd)](https://github.com/betterlib/discomd/blob/main/LICENSE)
 [![Node](https://img.shields.io/node/v/discomd)](https://www.npmjs.com/package/discomd)
 
 ## Install
