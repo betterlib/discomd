@@ -23,20 +23,16 @@ jobs:
       - run: npm run typecheck
       - run: npm run test
 
-  # Verifies the engines.node floor (npm run lint is excluded — it needs
-  # Node >= 20.19, see CONTRIBUTING.md).
+  # Verifies the engines.node floor. Build is excluded — tsup 9 needs
+  # Node ^22.18.0 || ^24.11.0, so CI builds on Node 22/24 above.
   test-min-node:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "14.18"
+          node-version: "20.19.0"
           cache: npm
       - run: npm install
-      # mocha 12 requires Node ^20.19.0 || >=22.12.0, so pin the last
-      # Node 14-compatible mocha for this job only.
-      - run: npm install --no-save mocha@10.8.2
       - run: npm run typecheck
       - run: npm run test
-      - run: npm run build

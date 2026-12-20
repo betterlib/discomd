@@ -66,7 +66,7 @@ toHTML("**bold** ||secret||", { disable: ["spoiler"] });
 
 ## Requirements
 
-- Node.js >= 14.18
+- Node.js >= 20.19.0
 
 ## Features
 
