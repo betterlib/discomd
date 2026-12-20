@@ -23,8 +23,9 @@ jobs:
       - run: npm run typecheck
       - run: npm run test
 
-  # Verifies the engines.node floor (npm run lint is excluded — it needs
-  # Node >= 20.19, see CONTRIBUTING.md).
+  # Verifies the engines.node floor. Lint and build are excluded — eslint 10
+  # needs Node >= 20.19 and tsup 9 needs Node ^22.18.0, so CI runs those
+  # on Node 22/24 above. mocha/c8 are pinned to the last Node 14 lines.
   test-min-node:
     runs-on: ubuntu-latest
     steps:
@@ -36,4 +37,3 @@ jobs:
       - run: npm install
       - run: npm run typecheck
       - run: npm run test
-      - run: npm run build
