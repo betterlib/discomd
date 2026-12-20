@@ -34,6 +34,9 @@ jobs:
           node-version: "14.18"
           cache: npm
       - run: npm install
+      # mocha 12 requires Node ^20.19.0 || >=22.12.0, so pin the last
+      # Node 14-compatible mocha for this job only.
+      - run: npm install --no-save mocha@10.8.2
       - run: npm run typecheck
       - run: npm run test
       - run: npm run build
